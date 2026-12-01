@@ -1,0 +1,24 @@
+[project]
+name = "scrapeak-mcp"
+version = "0.1.0"
+description = "MCP server for Scrapeak: Zillow, Google Maps, Furnished Finder and People Search data for AI assistants"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["mcp", "model-context-protocol", "claude", "scraper", "zillow", "google-maps", "real-estate", "lead-generation"]
+dependencies = ["mcp>=2.0", "httpx>=0.27", "uvicorn>=0.30"]
+
+[project.urls]
+Homepage = "https://scrapeak.com/?utm_source=pypi"
+Documentation = "https://docs.scrapeak.com"
+
+[project.scripts]
+scrapeak-mcp = "scrapeak_mcp.server:main"
+scrapeak-mcp-http = "scrapeak_mcp.http_app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scrapeak_mcp"]

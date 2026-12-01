@@ -1,0 +1,10 @@
+# Hosted MCP server at https://app.scrapeak.com/mcp
+# Runs on its own, outside the blue-green slots: it calls the public API, so a slot switch does not affect it.
+# Never set SCRAPEAK_API_KEY here: every user brings their own key.
+services:
+  mcp:
+    build: .
+    container_name: scrapeak_mcp
+    restart: always
+    ports:
+      - "127.0.0.1:8100:8100"
