@@ -1,12 +1,12 @@
 [project]
 name = "scrapeak-mcp"
-version = "0.1.0"
+version = "0.2.0"
 description = "MCP server for Scrapeak: Zillow, Google Maps, Furnished Finder and People Search data for AI assistants"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 keywords = ["mcp", "model-context-protocol", "claude", "scraper", "zillow", "google-maps", "real-estate", "lead-generation"]
-dependencies = ["mcp>=2.0", "httpx>=0.27", "uvicorn>=0.30"]
+dependencies = ["mcp>=2.0", "httpx>=0.27", "uvicorn>=0.30", "openpyxl>=3.1"]
 
 [project.urls]
 Homepage = "https://scrapeak.com/?utm_source=pypi"

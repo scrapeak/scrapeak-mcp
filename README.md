@@ -10,6 +10,8 @@ Ask things like:
 - "Show comps for zpid 66288024 and tell me if the list price is fair"
 - "Furnished rentals in Nashville, TN under $2,500 a month, available in March"
 - "Find the phone number of John Smith in Dallas, TX"
+- "Every week, put new Austin listings under $400k into my Google Sheet"
+- "How many credits do I have left?"
 
 ## 1. Get an API key
 
@@ -64,6 +66,13 @@ Needs [uv](https://docs.astral.sh/uv/). For Claude Desktop (`claude_desktop_conf
 | `furnished_finder_property` / `_photos` / `_availability` / `_coordinates` | Details of one property |
 | `furnished_finder_location_suggestions` | Location autocomplete |
 | `google_maps_search` | Businesses for a keyword + location |
+| `zillow_scrape_batch` | Many zpids / property URLs / search or region URLs in one call |
+| `zillow_price_chunks` / `_result` | Splits big Zillow searches into price ranges with a ready URL for each |
+| `people_search_bulk_estimate` / `_start` | Cost check and background run for a list of people searches |
+| `get_task_status` / `get_task_result` / `list_tasks` | Background task tracking |
+| `account_info` | Plan, credits used and left, renew date |
+| `list_scheduled_tasks`, `create_` / `update_` / `delete_` / `run_scheduled_task`, `scheduled_task_history` | Weekly Zillow search → Google Sheets automations |
+| `list_county_datasets` / `request_county_dataset` | Foreclosure, lis pendens, tax delinquent and probate datasets by US county |
 
 Each call uses credits from your Scrapeak plan, same as the REST API. Results include your remaining credits.
 Need more? [See plans](https://app.scrapeak.com/dashboard/plans?utm_source=mcp-readme).
