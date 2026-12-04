@@ -76,3 +76,9 @@ Needs [uv](https://docs.astral.sh/uv/). For Claude Desktop (`claude_desktop_conf
 
 Each call uses credits from your Scrapeak plan, same as the REST API. Results include your remaining credits.
 Need more? [See plans](https://app.scrapeak.com/dashboard/plans?utm_source=mcp-readme).
+
+## Try it on Glama
+
+[![Scrapeak MCP server](https://glama.ai/mcp/servers/scrapeak/scrapeak-mcp/badges/score.svg)](https://glama.ai/mcp/servers/scrapeak/scrapeak-mcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/scrapeak/scrapeak-mcp) you can browse every tool, check the quality score and test the server online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
